@@ -1,8 +1,20 @@
-# Batman
+# Batman Enhancer
 
-The isometric Batman of 1986 for the ZX Spectrum, by Jon Ritman and Bernie Drummond, as a program of its own for the ZX Spectrum Next. It is the same game: the same 151 rooms, rules, timing, controls and sounds of the 128K version. The pictures have 256 colours, and everything that moves goes smoothly at 50 or 60 pictures a second.
+The isometric Batman of 1986 for the ZX Spectrum, by Jon Ritman and Bernie Drummond for Ocean, as a program of its own for the ZX Spectrum Next. It is the same game: the same 151 rooms, rules, timing, controls and sounds of the 128K version. The pictures have 256 colours, and everything that moves goes smoothly at 50 or 60 pictures a second. Its start-up is that of [SPO/OGE](https://github.com/StalePixels/SPOOGE).
+
+<img src="docs/screenshots/turtles.png" width="256" height="192" alt="Batman by the turtles, in a room of red and green arches"> <img src="docs/screenshots/blocks.png" width="256" height="192" alt="A room full of blocks, with two rooms behind it"> <img src="docs/screenshots/flames.png" width="256" height="192" alt="A magenta room with flames on its walls">
 
 Robin is missing. Find the seven parts of the Batcraft, bring Batman back to it, and take the controls.
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Batman Enhancer](https://spun.nextbestnetwork.com/catalogue/6m6i54). On a Next with SPUN:
+
+```
+.spun get 6m6i54
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/6m6i54/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/batman](https://www.stalepixels.com/dev/spooge/batman/).
 
 ## What you need
 
